@@ -35,6 +35,8 @@ class TanamanController extends Controller
             'umur' => 'required|numeric',
             'lokasi_penanaman' => 'required',
             'jenis_perawatan' => 'required',
+            'deskripsi' => 'nullable|string',
+            'manfaat' => 'nullable|string',
         ]);
 
         $namaGambar = time() . '.' . $request->gambar->extension();
@@ -47,6 +49,8 @@ class TanamanController extends Controller
             'umur' => $request->umur,
             'lokasi_penanaman' => $request->lokasi_penanaman,
             'jenis_perawatan' => $request->jenis_perawatan,
+            'deskripsi' => $request->deskripsi,
+            'manfaat' => $request->manfaat,
         ]);
 
         return redirect()->route('tanaman.index')
@@ -68,6 +72,11 @@ class TanamanController extends Controller
             'umur' => 'required|numeric',
             'lokasi_penanaman' => 'required',
             'jenis_perawatan' => 'required',
+            'deskripsi' => 'nullable|string',
+            'manfaat' => 'nullable|string',
+            
+
+
         ]);
 
         $tanaman = Tanaman::findOrFail($id);
@@ -93,6 +102,8 @@ class TanamanController extends Controller
             'umur' => $request->umur,
             'lokasi_penanaman' => $request->lokasi_penanaman,
             'jenis_perawatan' => $request->jenis_perawatan,
+            'deskripsi' => $request->deskripsi,
+            'manfaat' => $request->manfaat,
         ]);
 
         return redirect()->route('tanaman.index')
@@ -149,7 +160,7 @@ public function detail($id)
 {
     $tanaman = Tanaman::findOrFail($id);
 
-    return view('detail', compact('tanaman'));
+    return view('tanaman.show', compact('tanaman'));
 }
     
 }

@@ -8,12 +8,14 @@ class Tanaman extends Model
 {
     protected $table = 'tanamans';
 
-    protected $fillable = [
-        'gambar',
-        'nama_tanaman',
-        'jenis',
-        'umur',
-        'lokasi_penanaman',
-        'jenis_perawatan',
-    ];
+protected $fillable = [
+    'gambar',
+    'nama_tanaman',
+    'jenis',
+    'umur',
+    'lokasi_penanaman',
+    'jenis_perawatan',
+    'deskripsi',
+    'manfaat'
+];
 }

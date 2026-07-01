@@ -147,6 +147,30 @@
                     required>{{ $tanaman->jenis_perawatan }}</textarea>
 
             </div>
+            <div class="mb-3">
+
+<label class="form-label">
+Deskripsi Tanaman
+</label>
+
+<textarea
+name="deskripsi"
+rows="4"
+class="form-control">{{ $tanaman->deskripsi }}</textarea>
+
+</div>
+<div class="mb-3">
+
+<label class="form-label">
+Manfaat Tanaman
+</label>
+
+<textarea
+name="manfaat"
+rows="5"
+class="form-control">{{ $tanaman->manfaat }}</textarea>
+
+</div>
 
             <button class="btn btn-warning">
 

@@ -79,7 +79,7 @@
 
 <a class="navbar-brand fw-bold" href="#">
 
-<img src="{{ asset('logo/logo.png') }}" width="40">
+<img src="{{ asset('logo/logo.png') }}" width="100">
 
 Tanaman Kebun
 
@@ -107,11 +107,11 @@ Login Admin
 
 <div class="container text-center">
 
-<img src="{{ asset('logo/logo.png') }}" width="120" class="mb-3">
+<img src="{{ asset('logo/logo.png') }}" width="250" class="mb-3">
 
 <h1 class="display-4 fw-bold">
 
-Sistem Informasi Tanaman Kebun
+Tanaman Kebun
 
 </h1>
 

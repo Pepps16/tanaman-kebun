@@ -96,19 +96,50 @@
 
             </div>
 
-            <div class="mb-3">
+<!-- Jenis Perawatan -->
+<div class="mb-3">
 
-                <label class="form-label">
-                    Jenis Perawatan
-                </label>
+    <label class="form-label">
+        Jenis Perawatan
+    </label>
 
-                <textarea
-                    name="jenis_perawatan"
-                    rows="4"
-                    class="form-control"
-                    required></textarea>
+    <textarea
+        name="jenis_perawatan"
+        rows="4"
+        class="form-control"
+        required></textarea>
 
-            </div>
+</div>
+
+<!-- Deskripsi -->
+<div class="mb-3">
+
+    <label class="form-label">
+        Deskripsi Tanaman
+    </label>
+
+    <textarea
+        name="deskripsi"
+        rows="4"
+        class="form-control"
+        placeholder="Masukkan deskripsi tanaman..."></textarea>
+
+</div>
+
+<!-- Manfaat -->
+<div class="mb-3">
+
+    <label class="form-label">
+        Manfaat Tanaman
+    </label>
+
+    <textarea
+        name="manfaat"
+        rows="5"
+        class="form-control"
+        placeholder="Masukkan manfaat tanaman..."></textarea>
+
+</div>
 
             <button class="btn btn-success">
 

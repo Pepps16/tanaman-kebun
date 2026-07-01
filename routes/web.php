@@ -13,8 +13,7 @@ Route::get('/detail/{id}', [TanamanController::class, 'detail'])
 Route::get('/dashboard',[DashboardController::class,'index'])
     ->middleware(['auth','verified'])
     ->name('dashboard');
-Route::get('/detail/{id}', [TanamanController::class, 'detail'])
-    ->name('tanaman.detail');
+
 // Semua halaman CRUD Tanaman hanya bisa diakses setelah login
 Route::middleware(['auth'])->group(function () {
 
